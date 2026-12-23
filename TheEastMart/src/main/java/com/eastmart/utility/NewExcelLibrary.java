@@ -19,7 +19,7 @@ public class NewExcelLibrary {
 	 * A class with methods which can be used to fetch data from excel files
 	 */
 
-	public static String path = System.getProperty("user.dir") + "\\src\\test\\resources\\TestData\\TestData_Demo.xlsx";
+	public static String path = System.getProperty("user.dir") + "/src/test/resources/TestData/TestData_Demo.xlsx";
 
 //	public  String path;
 	public FileInputStream fis = null;
