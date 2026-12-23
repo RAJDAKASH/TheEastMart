@@ -35,7 +35,7 @@ public class TrainData {
 	public static void trainDataCreateModel() {
 	
 	try {
-	 InputStreamFactory dataIn = new MarkableFileInputStreamFactory(new File(System.getProperty("user.dir")+"\\src\\main\\java\\com\\eastmart\\aipackage\\en-defect-category.train"));
+	 InputStreamFactory dataIn = new MarkableFileInputStreamFactory(new File(System.getProperty("user.dir")+"/src/main/java/com/eastmart/aipackage/en-defect-category.train"));
      ObjectStream lineStream = new PlainTextByLineStream(dataIn, "UTF-8");
      ObjectStream sampleStream = new DocumentSampleStream(lineStream);
 
@@ -50,7 +50,7 @@ public class TrainData {
      System.out.println("\nModel is successfully trained.");
      
      // save the model to local
-     BufferedOutputStream modelOut = new BufferedOutputStream(new FileOutputStream(System.getProperty("user.dir")+"\\src\\main\\java\\\\com\\eastmart\\aipackage\\en-defect-classifier-naive-bayes.bin"));
+     BufferedOutputStream modelOut = new BufferedOutputStream(new FileOutputStream(System.getProperty("user.dir")+"/src/main/java/com/eastmart/aipackage/en-defect-classifier-naive-bayes.bin"));
      model.serialize(modelOut);
      System.out.println("\nTrained Model is saved locally at : "+"model"+File.separator+"en-defect-classifier-naive-bayes.bin");
 

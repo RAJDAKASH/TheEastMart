@@ -57,7 +57,7 @@ public class BaseClass {
 
 		try {	
 			
-			DOMConfigurator.configure(System.getProperty("user.dir")+"\\src\\test\\resources\\Configuration\\log4j.xml");
+			DOMConfigurator.configure(System.getProperty("user.dir")+"/src/test/resources/Configuration/log4j.xml");
 			TrainData.trainDataCreateModel();
 		} 
 		catch (Exception e) {
@@ -83,7 +83,7 @@ public class BaseClass {
 		String currentUsrDir= System.getProperty("user.dir");
 		
 		Properties prop = new Properties();
-		String fileName = currentUsrDir+"\\src\\test\\resources\\Configuration\\config.properties";
+		String fileName = currentUsrDir+"/src/test/resources/Configuration/config.properties";
 		try (FileInputStream fis = new FileInputStream(fileName)) {
 		    prop.load(fis);
 		} catch (FileNotFoundException ex) {

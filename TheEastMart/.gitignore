@@ -1,1 +1,4 @@
 /target/
+/test-output/
+/src/test/resources/Logs/
+/src/main/java/com/eastmart/aipackage/*.bin
