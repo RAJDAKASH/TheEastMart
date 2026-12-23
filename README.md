@@ -1,5 +1,7 @@
 # TheEastMart
 
+[![checks](https://github.com/RAJDAKASH/TheEastMart/actions/workflows/checks.yml/badge.svg)](https://github.com/RAJDAKASH/TheEastMart/actions/workflows/checks.yml)
+
 A Selenium test automation framework for an e-commerce site, with a small text classifier that helps triage failures.
 
 When a test fails, the framework passes the error message to a Naive Bayes model built with Apache OpenNLP. The model estimates whether the failure is a **valid** or an **invalid** defect.
@@ -38,3 +40,4 @@ mvn clean test -DhubUrl="http://localhost:4444/wd/hub"
 
 - The training set is very small, so treat predictions as a demonstration.
 - The UI tests run against a live website, so page changes can break their locators.
+- The automatic checks on GitHub compile the project and run its unit test. They don't run the browser tests.
